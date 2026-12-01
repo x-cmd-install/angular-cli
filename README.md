@@ -14,11 +14,11 @@ x install angular-cli
 
 ## Code insight
 
-Total: **205,278** lines of code across **1875** files in the top 5 languages.
+Total: **205,260** lines of code across **1876** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 175,637 | 27,128 | 29,945 | 1605 |
+| TypeScript | 175,619 | 27,132 | 29,943 | 1606 |
 | Yaml | 16,148 | 12 | 1,346 | 4 |
 | Json | 11,763 | 0 | 1 | 227 |
 | JavaScript | 1,021 | 257 | 159 | 30 |
@@ -43,26 +43,34 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.2.31` (2026-11-23)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 27,025 · **Forks**: 11,795 · **Open issues**: 16,755 · **Contributors**: 685
+- **Stars**: 27,025 · **Forks**: 11,794 · **Open issues**: 16,757 · **Contributors**: 685
 
 ## Totals (cumulative)
 
-- **Releases**: 1063 · **Merged PRs**: 14685 · **Open PRs**: 30 · **Closed issues**: 16554 · **Open issues**: 201 · **Commits**: 19232
+- **Releases**: 1063 · **Merged PRs**: 14688 · **Open PRs**: 33 · **Closed issues**: 16559 · **Open issues**: 198 · **Commits**: 19233
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 9 | 120 | 19 | 8 | 12 | 61 |
-| last60d | 2026-10-01 | 29 | 402 | 23 | 55 | 17 | 282 |
-| 90d | 2026-09-01 | 40 | 591 | 24 | 90 | 18 | 417 |
-| last180d | 2026-06-03 | 86 | 1091 | 25 | 216 | 21 | 786 |
-| 360d | 2025-12-05 | 100 | 1964 | 29 | 409 | 41 | 1433 |
-| last720d | 2024-12-10 | 100 | 3975 | 29 | 1070 | 76 | 3411 |
+| 30d | 2026-11-01 | 9 | 123 | 22 | 11 | 11 | 62 |
+| last60d | 2026-10-02 | 27 | 399 | 26 | 56 | 16 | 283 |
+| 90d | 2026-09-02 | 40 | 579 | 27 | 92 | 17 | 418 |
+| last180d | 2026-06-04 | 84 | 1085 | 28 | 219 | 20 | 787 |
+| 360d | 2025-12-06 | 100 | 1965 | 32 | 410 | 40 | 1434 |
+| last720d | 2024-12-11 | 100 | 3971 | 32 | 1072 | 72 | 3408 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/angular-cli). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `22.3.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +81,4 @@ Install metadata for angular-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:35:19Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:58:07Z._
