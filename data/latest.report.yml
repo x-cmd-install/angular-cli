@@ -2,104 +2,104 @@ about:
   description: "CLI tool for Angular"
   license: MIT
   homepage: https://cli.angular.dev
-  head: 612cde0
+  head: 8f73db6
   archived: false
   latestVersion: "v21.2.31"
   latestRelease: "v21.2.31"
   latestPrerelease: "v22.3.0-rc.0"
-  collectedAt: 2026-12-01T15:57:37Z
+  collectedAt: 2026-12-02T22:51:37Z
 timeline:
   created: 2015-06-04
-  lastCommit: 2026-11-30
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-23
   lastRelease: 2026-11-23
   lastPrerelease: 2026-11-12
 popularity:
-  star: 27025
+  star: 27027
   watcher: 958
-  fork: 11794
+  fork: 11795
   release: 1063
   contributor: 685
-  pullRequest: 17489
-  issue: 16757
+  pullRequest: 17496
+  issue: 16759
 language:
-  TypeScript: 7690488
+  TypeScript: 7707186
   Starlark: 118029
   HTML: 51746
   JavaScript: 36691
   EJS: 12375
   jq: 1674
   CSS: 240
-totalBytes: 7911243
+totalBytes: 7927941
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 9
-    mergedPR: 123
-    openPR: 22
-    closedIssue: 11
-    openIssue: 11
-    commit: 62
+    mergedPR: 122
+    openPR: 15
+    closedIssue: 12
+    openIssue: 12
+    commit: 71
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 27
-    mergedPR: 399
-    openPR: 26
+    mergedPR: 409
+    openPR: 19
     closedIssue: 56
-    openIssue: 16
-    commit: 283
+    openIssue: 15
+    commit: 292
   last90d:
-    since: 2026-09-02
-    release: 40
-    mergedPR: 579
-    openPR: 27
-    closedIssue: 92
-    openIssue: 17
-    commit: 418
+    since: 2026-09-03
+    release: 36
+    mergedPR: 575
+    openPR: 20
+    closedIssue: 91
+    openIssue: 18
+    commit: 427
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 84
-    mergedPR: 1085
-    openPR: 28
+    mergedPR: 1092
+    openPR: 21
     closedIssue: 219
-    openIssue: 20
-    commit: 787
+    openIssue: 21
+    commit: 796
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 1965
-    openPR: 32
-    closedIssue: 410
-    openIssue: 40
-    commit: 1434
+    mergedPR: 1976
+    openPR: 25
+    closedIssue: 411
+    openIssue: 41
+    commit: 1443
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 3971
-    openPR: 32
-    closedIssue: 1072
-    openIssue: 72
-    commit: 3408
+    mergedPR: 3977
+    openPR: 25
+    closedIssue: 1069
+    openIssue: 73
+    commit: 3409
 total:
   release: 1063
-  mergedPR: 14688
-  openPR: 33
-  closedIssue: 16559
-  openIssue: 198
-  commit: 19233
+  mergedPR: 14699
+  openPR: 26
+  closedIssue: 16560
+  openIssue: 199
+  commit: 19242
 ---
 path: /home/runner/.x-repo/github.com/angular/angular-cli
-collectedAt: 2026-12-01T15:58:02Z
+collectedAt: 2026-12-02T22:52:09Z
 loc:
   TypeScript:
-    code: 175619
-    comments: 27132
-    blanks: 29943
+    code: 176076
+    comments: 27136
+    blanks: 30006
     files: 1606
   Yaml:
-    code: 16148
+    code: 15975
     comments: 12
-    blanks: 1346
+    blanks: 1332
     files: 4
   Json:
     code: 11763
@@ -127,9 +127,9 @@ loc:
     blanks: 7559
     files: 71
 total:
-  code: 206321
-  comments: 48349
-  blanks: 39177
+  code: 206605
+  comments: 48353
+  blanks: 39226
   files: 1954
 ---
 date: "2026-08-20T16:15:52Z"
