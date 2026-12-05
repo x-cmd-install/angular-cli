@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v21.2.31` (2026-11-23)
-- **Last commit**: 2026-12-03
+- **Latest**: `v21.2.32` (2026-12-04)
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 27,023 · **Forks**: 11,795 · **Open issues**: 16,759 · **Contributors**: 685
+- **Stars**: 27,017 · **Forks**: 11,794 · **Open issues**: 16,763 · **Contributors**: 685
 
 ## Totals (cumulative)
 
-- **Releases**: 1063 · **Merged PRs**: 14705 · **Open PRs**: 26 · **Closed issues**: 16561 · **Open issues**: 198 · **Commits**: 19247
+- **Releases**: 1064 · **Merged PRs**: 14707 · **Open PRs**: 33 · **Closed issues**: 16560 · **Open issues**: 203 · **Commits**: 19248
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 9 | 109 | 15 | 13 | 11 | 76 |
-| last60d | 2026-10-05 | 27 | 410 | 19 | 56 | 14 | 297 |
-| 90d | 2026-09-05 | 36 | 577 | 20 | 92 | 17 | 432 |
-| last180d | 2026-06-07 | 84 | 1098 | 21 | 218 | 20 | 801 |
-| 360d | 2025-12-09 | 100 | 1966 | 25 | 411 | 40 | 1448 |
-| last720d | 2024-12-14 | 100 | 3978 | 25 | 1064 | 72 | 3404 |
+| 30d | 2026-11-05 | 9 | 104 | 22 | 13 | 16 | 77 |
+| last60d | 2026-10-06 | 26 | 405 | 26 | 53 | 18 | 298 |
+| 90d | 2026-09-06 | 37 | 579 | 27 | 91 | 22 | 433 |
+| last180d | 2026-06-08 | 85 | 1098 | 28 | 217 | 25 | 802 |
+| 360d | 2025-12-10 | 100 | 1952 | 32 | 409 | 45 | 1449 |
+| last720d | 2024-12-15 | 100 | 3980 | 32 | 1064 | 77 | 3404 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for angular-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:57:52Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:28:31Z._
