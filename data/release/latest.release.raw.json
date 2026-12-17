@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/angular/angular-cli/releases/475783906",
-  "assets_url": "https://api.github.com/repos/angular/angular-cli/releases/475783906/assets",
-  "upload_url": "https://uploads.github.com/repos/angular/angular-cli/releases/475783906/assets{?name,label}",
-  "html_url": "https://github.com/angular/angular-cli/releases/tag/v22.3.1",
-  "id": 475783906,
+  "url": "https://api.github.com/repos/angular/angular-cli/releases/485297336",
+  "assets_url": "https://api.github.com/repos/angular/angular-cli/releases/485297336/assets",
+  "upload_url": "https://uploads.github.com/repos/angular/angular-cli/releases/485297336/assets{?name,label}",
+  "html_url": "https://github.com/angular/angular-cli/releases/tag/v22.3.2",
+  "id": 485297336,
   "author": {
     "login": "dgp1130",
     "id": 11010321,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAjLs284cW-Li",
-  "tag_name": "v22.3.1",
+  "node_id": "RE_kwDOAjLs284c7Qy4",
+  "tag_name": "v22.3.2",
   "target_commitish": "main",
-  "name": "22.3.1",
+  "name": "22.3.2",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-09T20:31:42Z",
-  "updated_at": "2026-12-09T20:31:47Z",
-  "published_at": "2026-12-09T20:31:47Z",
+  "created_at": "2026-12-16T18:52:36Z",
+  "updated_at": "2026-12-16T18:52:40Z",
+  "published_at": "2026-12-16T18:52:40Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/angular/angular-cli/tarball/v22.3.1",
-  "zipball_url": "https://api.github.com/repos/angular/angular-cli/zipball/v22.3.1",
-  "body": "### @schematics/angular\n| Commit | Description |\n| -- | -- |\n| [![fix - a9d4d14bbf](https://img.shields.io/badge/a9d4d14bbf-fix-green)](https://github.com/angular/angular-cli/commit/a9d4d14bbf6b30536abfc6d8859ef4cd013e14fc) | skip NgModules without bootstrap when resolving the app component |\n### @angular/cli\n| Commit | Description |\n| -- | -- |\n| [![fix - 12b47f16bb](https://img.shields.io/badge/12b47f16bb-fix-green)](https://github.com/angular/angular-cli/commit/12b47f16bb32ce6b02d4ac91db1a159c2c08bfaa) | respect pnpm minimumReleaseAgeExclude in ng update |\n| [![fix - 639eb1c6ee](https://img.shields.io/badge/639eb1c6ee-fix-green)](https://github.com/angular/angular-cli/commit/639eb1c6eea539a4f9269e6ca9710ba61f00a39d) | validate path options against MCP roots in host execution |\n### @angular/build\n| Commit | Description |\n| -- | -- |\n| [![fix - 7f432a5fcc](https://img.shields.io/badge/7f432a5fcc-fix-green)](https://github.com/angular/angular-cli/commit/7f432a5fcc2208b572fd778b03b2cf73784cc6df) | clear stale component updates on dev-server page reload |\n| [![fix - c272b38f18](https://img.shields.io/badge/c272b38f18-fix-green)](https://github.com/angular/angular-cli/commit/c272b38f183f6435cf8cd173e687e0c4ffaba62e) | flush pending JIT NgModule scopes in Vitest beforeAll |\n| [![fix - 19206e00e8](https://img.shields.io/badge/19206e00e8-fix-green)](https://github.com/angular/angular-cli/commit/19206e00e8e5a72e9096d3026c31f13504febbe1) | keep AOT rebuilds incremental when type checking is disabled |\n| [![fix - 42e6408457](https://img.shields.io/badge/42e6408457-fix-green)](https://github.com/angular/angular-cli/commit/42e64084577ae0f3fb3f92b364b2ddbf44d58a65) | preserve client abort signal in Vite SSR middleware (#34781) |\n| [![fix - 7f2d35e221](https://img.shields.io/badge/7f2d35e221-fix-green)](https://github.com/angular/angular-cli/commit/7f2d35e2218d15eb9f857a588489a615c0d1d269) | refresh template diagnostics on Windows after an external template changes |\n### @angular/ssr\n| Commit | Description |\n| -- | -- |\n| [![fix - 2d18edd35f](https://img.shields.io/badge/2d18edd35f-fix-green)](https://github.com/angular/angular-cli/commit/2d18edd35f2903f787fb922a03feaea57a2263d9) | guard aborted requests across rendering and serialization |\n| [![fix - f82f82ec90](https://img.shields.io/badge/f82f82ec90-fix-green)](https://github.com/angular/angular-cli/commit/f82f82ec908a832011bf65e1f2eb4547924d42f7) | harden platform destruction and response cleanup guards (#34781) |\n| [![fix - a469f55ec6](https://img.shields.io/badge/a469f55ec6-fix-green)](https://github.com/angular/angular-cli/commit/a469f55ec64e07f900f80502a0ea97d473e22374) | harden proxy and host header parsing and validation |\n| [![fix - 5d3baa165a](https://img.shields.io/badge/5d3baa165a-fix-green)](https://github.com/angular/angular-cli/commit/5d3baa165a4dc85a73ef474258a31a4752420477) | log errors thrown while destroying the platform |\n| [![fix - 7a07ded735](https://img.shields.io/badge/7a07ded735-fix-green)](https://github.com/angular/angular-cli/commit/7a07ded735278eaed905ff24cd48453a2177fd5d) | warn once about untrusted proxy headers |\n| [![fix - 1b328479c6](https://img.shields.io/badge/1b328479c6-fix-green)](https://github.com/angular/angular-cli/commit/1b328479c602969b34bb417dea53453b11169ccb) | wrap non-Error values thrown while rendering (#34802) |\n| [![fix - d5634634cf](https://img.shields.io/badge/d5634634cf-fix-green)](https://github.com/angular/angular-cli/commit/d5634634cf52fa876d8a081fee9cd0a19bc07f27) | wrap non-Error values thrown while rendering in `CommonEngine` (#34802) |\n"
+  "tarball_url": "https://api.github.com/repos/angular/angular-cli/tarball/v22.3.2",
+  "zipball_url": "https://api.github.com/repos/angular/angular-cli/zipball/v22.3.2",
+  "body": "### @angular/build\n| Commit | Description |\n| -- | -- |\n| [![fix - 8fd6b36f7c](https://img.shields.io/badge/8fd6b36f7c-fix-green)](https://github.com/angular/angular-cli/commit/8fd6b36f7c805ead1969380cbc63d98c4974f472) | apply build conditions to dev server prebundling |\n| [![fix - ab60e44ae9](https://img.shields.io/badge/ab60e44ae9-fix-green)](https://github.com/angular/angular-cli/commit/ab60e44ae98a824f4ada7e9662433bdf0c3d3108) | apply build conditions to the Karma unit-test runner |\n| [![fix - 2599b15503](https://img.shields.io/badge/2599b15503-fix-green)](https://github.com/angular/angular-cli/commit/2599b155037e8eed90add274defbb25e3acc143b) | apply build conditions to the Vitest runner |\n### @angular/ssr\n| Commit | Description |\n| -- | -- |\n| [![fix - 2a4ff22a43](https://img.shields.io/badge/2a4ff22a43-fix-green)](https://github.com/angular/angular-cli/commit/2a4ff22a43521d88abab424b1cb10e9cc776c518) | compare the whole language subtag when matching the preferred locale |\n| [![fix - f7c674d7a0](https://img.shields.io/badge/f7c674d7a0-fix-green)](https://github.com/angular/angular-cli/commit/f7c674d7a0ad12196c0acb50d484b2f19c71aa99) | reject backslashes and dot segments in request paths |\n| [![fix - 1ff61147b2](https://img.shields.io/badge/1ff61147b2-fix-green)](https://github.com/angular/angular-cli/commit/1ff61147b2ceeecd44783336980a795cde14dd49) | support ports in `allowedHosts` |\n"
 }
