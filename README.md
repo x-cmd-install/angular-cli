@@ -14,12 +14,12 @@ x install angular-cli
 
 ## Code insight
 
-Total: **207,805** lines of code across **1885** files in the top 5 languages.
+Total: **208,124** lines of code across **1886** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 178,060 | 27,384 | 30,295 | 1615 |
-| Yaml | 16,252 | 12 | 1,360 | 4 |
+| TypeScript | 178,319 | 27,412 | 30,336 | 1616 |
+| Yaml | 16,312 | 12 | 1,370 | 4 |
 | Json | 11,763 | 0 | 1 | 227 |
 | JavaScript | 1,021 | 257 | 159 | 30 |
 | Html | 709 | 59 | 37 | 9 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v22.4.0-next.1` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Latest**: `v22.3.2` (2026-12-16)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 27,021 · **Forks**: 11,800 · **Open issues**: 16,777 · **Contributors**: 689
+- **Stars**: 27,020 · **Forks**: 11,797 · **Open issues**: 16,777 · **Contributors**: 689
 
 ## Totals (cumulative)
 
-- **Releases**: 1068 · **Merged PRs**: 14751 · **Open PRs**: 46 · **Closed issues**: 16568 · **Open issues**: 209 · **Commits**: 19283
+- **Releases**: 1069 · **Merged PRs**: 14760 · **Open PRs**: 46 · **Closed issues**: 16568 · **Open issues**: 209 · **Commits**: 19290
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 8 | 100 | 31 | 17 | 15 | 62 |
-| last60d | 2026-10-17 | 22 | 360 | 39 | 47 | 24 | 250 |
-| 90d | 2026-09-17 | 36 | 553 | 40 | 92 | 28 | 396 |
-| last180d | 2026-06-19 | 81 | 1063 | 41 | 212 | 31 | 792 |
-| 360d | 2025-12-21 | 100 | 1928 | 45 | 404 | 48 | 1410 |
-| last720d | 2024-12-26 | 100 | 3963 | 45 | 1048 | 81 | 3364 |
+| 30d | 2026-11-17 | 9 | 105 | 30 | 17 | 15 | 69 |
+| last60d | 2026-10-18 | 23 | 364 | 39 | 44 | 24 | 257 |
+| 90d | 2026-09-18 | 37 | 554 | 40 | 89 | 28 | 403 |
+| last180d | 2026-06-20 | 82 | 1072 | 41 | 212 | 31 | 799 |
+| 360d | 2025-12-22 | 100 | 1932 | 45 | 403 | 48 | 1417 |
+| last720d | 2024-12-27 | 100 | 3972 | 45 | 1046 | 81 | 3370 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for angular-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:41:43Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:05:31Z._
