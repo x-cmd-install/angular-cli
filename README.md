@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,020 · **Forks**: 11,800 · **Open issues**: 16,777 · **Contributors**: 689
+- **Stars**: 27,020 · **Forks**: 11,800 · **Open issues**: 16,778 · **Contributors**: 689
 
 ## Totals (cumulative)
 
-- **Releases**: 1070 · **Merged PRs**: 14777 · **Open PRs**: 46 · **Closed issues**: 16570 · **Open issues**: 207 · **Commits**: 19301
+- **Releases**: 1070 · **Merged PRs**: 14777 · **Open PRs**: 47 · **Closed issues**: 16570 · **Open issues**: 208 · **Commits**: 19301
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 104 | 30 | 16 | 12 | 70 |
-| last60d | 2026-10-21 | 24 | 324 | 38 | 38 | 20 | 210 |
-| 90d | 2026-09-21 | 38 | 566 | 40 | 86 | 26 | 392 |
-| last180d | 2026-06-23 | 83 | 1080 | 41 | 212 | 29 | 787 |
-| 360d | 2025-12-25 | 100 | 1943 | 45 | 403 | 46 | 1413 |
-| last720d | 2024-12-30 | 100 | 3988 | 45 | 1045 | 79 | 3381 |
+| 30d | 2026-11-21 | 8 | 104 | 31 | 16 | 13 | 70 |
+| last60d | 2026-10-22 | 24 | 303 | 39 | 36 | 21 | 210 |
+| 90d | 2026-09-22 | 38 | 561 | 41 | 83 | 27 | 392 |
+| last180d | 2026-06-24 | 83 | 1069 | 42 | 208 | 30 | 787 |
+| 360d | 2025-12-26 | 100 | 1941 | 46 | 403 | 47 | 1413 |
+| last720d | 2024-12-31 | 100 | 3988 | 46 | 1042 | 80 | 3381 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for angular-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:45:01Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:16:30Z._
