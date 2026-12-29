@@ -47,30 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,019 · **Forks**: 11,793 · **Open issues**: 16,780 · **Contributors**: 689
+- **Stars**: 27,020 · **Forks**: 11,798 · **Open issues**: 16,787 · **Contributors**: 689
 
 ## Totals (cumulative)
 
-- **Releases**: 1070 · **Merged PRs**: 14780 · **Open PRs**: 58 · **Closed issues**: 16570 · **Open issues**: 210 · **Commits**: 19302
+- **Releases**: 1070 · **Merged PRs**: 14780 · **Open PRs**: 70 · **Closed issues**: 16570 · **Open issues**: 217 · **Commits**: 19302
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 7 | 92 | 38 | 13 | 14 | 57 |
-| last60d | 2026-10-29 | 16 | 232 | 50 | 24 | 23 | 144 |
-| 90d | 2026-09-29 | 36 | 522 | 52 | 73 | 28 | 362 |
-| last180d | 2026-07-01 | 79 | 1040 | 53 | 197 | 31 | 774 |
-| 360d | 2026-01-02 | 100 | 1936 | 57 | 396 | 49 | 1397 |
-| last720d | 2025-01-07 | 100 | 3971 | 57 | 1033 | 82 | 3367 |
-
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/angular-cli). **4** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `22.3.2` | ✅ latest |
+| 30d | 2026-11-29 | 7 | 92 | 50 | 13 | 21 | 57 |
+| last60d | 2026-10-30 | 16 | 218 | 61 | 24 | 30 | 144 |
+| 90d | 2026-09-30 | 36 | 515 | 64 | 71 | 35 | 362 |
+| last180d | 2026-07-02 | 75 | 1036 | 65 | 195 | 38 | 774 |
+| 360d | 2026-01-03 | 100 | 1936 | 69 | 395 | 56 | 1397 |
+| last720d | 2025-01-08 | 100 | 3948 | 69 | 1028 | 89 | 3357 |
 
 ## Improve this data
 
@@ -81,4 +73,4 @@ Install metadata for angular-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:58:57Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:33Z._
