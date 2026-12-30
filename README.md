@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v21.2.34` (2026-12-17)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
-- **Stars**: 27,020 · **Forks**: 11,798 · **Open issues**: 16,787 · **Contributors**: 689
+- **Stars**: 27,019 · **Forks**: 11,799 · **Open issues**: 16,787 · **Contributors**: 689
 
 ## Totals (cumulative)
 
-- **Releases**: 1070 · **Merged PRs**: 14780 · **Open PRs**: 70 · **Closed issues**: 16570 · **Open issues**: 217 · **Commits**: 19302
+- **Releases**: 1070 · **Merged PRs**: 14784 · **Open PRs**: 73 · **Closed issues**: 16570 · **Open issues**: 217 · **Commits**: 19304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 7 | 92 | 50 | 13 | 21 | 57 |
-| last60d | 2026-10-30 | 16 | 218 | 61 | 24 | 30 | 144 |
-| 90d | 2026-09-30 | 36 | 515 | 64 | 71 | 35 | 362 |
-| last180d | 2026-07-02 | 75 | 1036 | 65 | 195 | 38 | 774 |
-| 360d | 2026-01-03 | 100 | 1936 | 69 | 395 | 56 | 1397 |
-| last720d | 2025-01-08 | 100 | 3948 | 69 | 1028 | 89 | 3357 |
+| 30d | 2026-11-30 | 7 | 93 | 52 | 11 | 21 | 59 |
+| last60d | 2026-10-31 | 16 | 219 | 63 | 23 | 30 | 146 |
+| 90d | 2026-10-01 | 36 | 501 | 67 | 70 | 35 | 364 |
+| last180d | 2026-07-03 | 75 | 1040 | 68 | 194 | 38 | 776 |
+| 360d | 2026-01-04 | 100 | 1940 | 72 | 394 | 56 | 1399 |
+| last720d | 2025-01-09 | 100 | 3944 | 72 | 1022 | 89 | 3338 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for angular-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:33Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:00:43Z._
